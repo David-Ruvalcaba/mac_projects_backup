@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="supply_types">
+        <item>1.5%</item>
+        <item>2.5%</item>
+        <item>7.5%</item>
+    </string-array>
+    <color name="colorBackground">#121212</color>
+    <color name="colorOnBackground">#FFFFFF</color>
+    <color name="colorOnPrimary">#000000</color>
+    <color name="colorOnSecondary">#000000</color>
+    <color name="colorOnSurface">#FFFFFF</color>
+    <color name="colorPrimary">#03DAC6</color>
+    <color name="colorSecondary">#BB86FC</color>
+    <color name="colorSurface">#1E1E1E</color>
+    <color name="divider">#33FFFFFF</color>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="spacing_default">16dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <string name="add_supply">Add Supply</string>
+    <string name="app_name">Supply Tracker</string>
+    <string name="clear_filter">Clear</string>
+    <string name="empty_list_message">No supply items yet. Add one!</string>
+    <string name="filter">Filter</string>
+    <string name="input_error_name">Name is required</string>
+    <string name="input_error_quantity">Quantity must be a positive number</string>
+    <string name="input_error_subtype">Subtype is required</string>
+    <string name="input_error_type">Type is required</string>
+    <string name="name">Name</string>
+    <string name="quantity">Quantity</string>
+    <string name="save">Save</string>
+    <string name="sub_type">Subtype</string>
+    <string name="supply_saved_message">Supply item saved</string>
+    <string name="title_add_supply">Add Supply</string>
+    <string name="title_supply_list">Supplies</string>
+    <string name="type">Type</string>
+    <string name="unit">Unit</string>
+    <style name="Theme.SupplyTracker" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="colorOnBackground">@color/colorOnBackground</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+    </style>
+</resources>

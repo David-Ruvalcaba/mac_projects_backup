@@ -1,0 +1,15 @@
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/bin/Debug/net7.0/MyProject
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/bin/Debug/net7.0/MyProject.deps.json
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/bin/Debug/net7.0/MyProject.runtimeconfig.json
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/bin/Debug/net7.0/MyProject.dll
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/bin/Debug/net7.0/MyProject.pdb
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/obj/Debug/net7.0/MyProject.csproj.AssemblyReference.cache
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/obj/Debug/net7.0/MyProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/obj/Debug/net7.0/MyProject.AssemblyInfoInputs.cache
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/obj/Debug/net7.0/MyProject.AssemblyInfo.cs
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/obj/Debug/net7.0/MyProject.csproj.CoreCompileInputs.cache
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/obj/Debug/net7.0/MyProject.dll
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/obj/Debug/net7.0/refint/MyProject.dll
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/obj/Debug/net7.0/MyProject.pdb
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/obj/Debug/net7.0/MyProject.genruntimeconfig.cache
+/Users/davidruvalcaba/Desktop/Personal/Projects/MyProject/obj/Debug/net7.0/ref/MyProject.dll

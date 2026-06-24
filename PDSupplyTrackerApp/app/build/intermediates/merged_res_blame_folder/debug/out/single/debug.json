@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.suppliestracker.offlineapp-merged_res-35:/layout_fragment_add_supply.xml.flat",
+        "source": "com.suppliestracker.offlineapp-main-37:/layout/fragment_add_supply.xml"
+    },
+    {
+        "merged": "com.suppliestracker.offlineapp-merged_res-35:/color_bottom_nav_color.xml.flat",
+        "source": "com.suppliestracker.offlineapp-main-37:/color/bottom_nav_color.xml"
+    },
+    {
+        "merged": "com.suppliestracker.offlineapp-merged_res-35:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.suppliestracker.offlineapp-main-37:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.suppliestracker.offlineapp-merged_res-35:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.suppliestracker.offlineapp-main-37:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.suppliestracker.offlineapp-merged_res-35:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.suppliestracker.offlineapp-main-37:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.suppliestracker.offlineapp-merged_res-35:/layout_item_supply.xml.flat",
+        "source": "com.suppliestracker.offlineapp-main-37:/layout/item_supply.xml"
+    },
+    {
+        "merged": "com.suppliestracker.offlineapp-merged_res-35:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.suppliestracker.offlineapp-main-37:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.suppliestracker.offlineapp-merged_res-35:/drawable_ic_add.xml.flat",
+        "source": "com.suppliestracker.offlineapp-main-37:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.suppliestracker.offlineapp-merged_res-35:/layout_activity_main.xml.flat",
+        "source": "com.suppliestracker.offlineapp-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.suppliestracker.offlineapp-merged_res-35:/drawable_ic_list.xml.flat",
+        "source": "com.suppliestracker.offlineapp-main-37:/drawable/ic_list.xml"
+    },
+    {
+        "merged": "com.suppliestracker.offlineapp-merged_res-35:/layout_fragment_supply_list.xml.flat",
+        "source": "com.suppliestracker.offlineapp-main-37:/layout/fragment_supply_list.xml"
+    }
+]

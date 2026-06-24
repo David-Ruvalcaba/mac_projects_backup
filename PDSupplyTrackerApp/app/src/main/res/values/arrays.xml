@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="supply_types">
+        <item>1.5%</item>
+        <item>2.5%</item>
+        <item>7.5%</item>
+    </string-array>
+</resources>

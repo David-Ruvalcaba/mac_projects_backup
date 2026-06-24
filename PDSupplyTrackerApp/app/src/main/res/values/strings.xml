@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Supply Tracker</string>
+    <string name="title_supply_list">Supplies</string>
+    <string name="title_add_supply">Add Supply</string>
+    <string name="filter">Filter</string>
+    <string name="clear_filter">Clear</string>
+    <string name="add_supply">Add Supply</string>
+    <string name="name">Name</string>
+    <string name="type">Type</string>
+    <string name="sub_type">Subtype</string>
+    <string name="quantity">Quantity</string>
+    <string name="unit">Unit</string>
+    <string name="save">Save</string>
+    <string name="empty_list_message">No supply items yet. Add one!</string>
+    <string name="input_error_name">Name is required</string>
+    <string name="input_error_type">Type is required</string>
+    <string name="input_error_subtype">Subtype is required</string>
+    <string name="input_error_quantity">Quantity must be a positive number</string>
+    <string name="supply_saved_message">Supply item saved</string>
+</resources>

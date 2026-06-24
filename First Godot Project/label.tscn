@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dcl6w3hbum1dg"]
+
+[node name="Label" type="Label"]
+offset_left = 506.0
+offset_top = 291.0
+offset_right = 597.0
+offset_bottom = 314.0
+text = "Hello World"
+horizontal_alignment = 1

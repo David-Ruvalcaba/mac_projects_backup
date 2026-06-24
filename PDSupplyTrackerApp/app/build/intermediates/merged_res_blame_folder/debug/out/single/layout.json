@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.suppliestracker.offlineapp-mergeDebugResources-34:/layout/activity_main.xml",
+        "source": "com.suppliestracker.offlineapp-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.suppliestracker.offlineapp-mergeDebugResources-34:/layout/fragment_add_supply.xml",
+        "source": "com.suppliestracker.offlineapp-main-37:/layout/fragment_add_supply.xml"
+    },
+    {
+        "merged": "com.suppliestracker.offlineapp-mergeDebugResources-34:/layout/item_supply.xml",
+        "source": "com.suppliestracker.offlineapp-main-37:/layout/item_supply.xml"
+    },
+    {
+        "merged": "com.suppliestracker.offlineapp-mergeDebugResources-34:/layout/fragment_supply_list.xml",
+        "source": "com.suppliestracker.offlineapp-main-37:/layout/fragment_supply_list.xml"
+    }
+]

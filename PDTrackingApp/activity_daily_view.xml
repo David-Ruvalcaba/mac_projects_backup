@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter Daily Usage"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/daily_usage_bag_2_5_5L"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Usage of 2.5% 5L solution bag"
+        android:inputType="number"/>
+
+    <EditText
+        android:id="@+id/daily_usage_bag_1_5_3L"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Usage of 1.5% 3L solution bag"
+        android:inputType="number"/>
+
+    <EditText
+        android:id="@+id/daily_usage_bag_7_5_2L"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Usage of 7.5% 2L solution bag"
+        android:inputType="number"/>
+
+    <Button
+        android:id="@+id/submit_usage_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Submit Usage"
+        android:layout_marginTop="16dp"/>
+</LinearLayout>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Current Supply"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/supply_bag_1_5_5L"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1.5% 5L solution bags: 0"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/supply_bag_2_5_5L"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2.5% 5L solution bags: 0"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/supply_bag_1_5_3L"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1.5% 3L solution bags: 0"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/supply_bag_2_5_3L"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2.5% 3L solution bags: 0"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/supply_bag_7_5_2L"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="7.5% 2L solution bags: 0"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/refresh_supply_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Refresh Supply"
+        android:layout_marginTop="16dp"/>
+</LinearLayout>
